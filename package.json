@@ -1,0 +1,24 @@
+{
+  "name": "healthfit",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.4.2",
+    "@garmin/fitsdk": "21.223.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "jose": "6.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1",
+    "prettier": "3.10.2"
+  },
+  "private": true
+}

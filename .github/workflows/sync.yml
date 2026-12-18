@@ -1,0 +1,25 @@
+name: Import
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *'
+permissions:
+  contents: read
+  id-token: write
+concurrency: healthfit
+jobs:
+  sync:
+    if: github.event.repository.private && vars.SYNC_ENABLED == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts --omit=dev
+      - run: node import.js
+        env:
+          ORIGIN: ${{ vars.ORIGIN }}

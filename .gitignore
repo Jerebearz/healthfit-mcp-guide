@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.env*
+.dev.vars*
+*.fit
+*.FIT
+*.gpx
+*.tcx
+*.zip
+*.pem
+*.key
+*.p12
+*.json
+!package*.json
+*.sqlite*
+*.log
