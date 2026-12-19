@@ -1,6 +1,6 @@
 # HealthFit MCP Setup Guide
 
-HealthFit MCP indexes FIT workouts from a dedicated Google Drive folder for ChatGPT or Claude. This public reference shows the code and setup. For your own deployment, put the source in a **separate private repository** on its `main` branch. The import Worker accepts GitHub Actions jobs only from the configured private repository. [Web setup guide](https://fitness-connector-guides.orderlyorbit4.chatgpt.site/healthfit/)
+HealthFit MCP indexes FIT workouts from a dedicated Google Drive folder for ChatGPT or Claude. This public reference shows the code and setup. For your own deployment, put the source in a **separate private repository** on its `main` branch. The import Worker accepts GitHub Actions jobs only from the configured private repository. [Web setup guide](https://byjeremycheung.com/fitness-connectors/healthfit/)
 
 ## 1. Confirm the export
 
