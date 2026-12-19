@@ -1,6 +1,17 @@
-# HealthFit MCP Setup Guide
+# Detailed workout data for ChatGPT and Claude
 
-HealthFit MCP indexes FIT workouts from a dedicated Google Drive folder for ChatGPT or Claude. This public reference shows the code and setup. For your own deployment, put the source in a **separate private repository** on its `main` branch. The import Worker accepts GitHub Actions jobs only from the configured private repository. [Web setup guide](https://byjeremycheung.com/fitness-connectors/healthfit/)
+Ask about your power on a climb, map GPS points from a run, or compare pace and heart rate across intervals. HealthFit MCP reads the samples inside your FIT files and makes them available to ChatGPT and Claude. Set up the connector once, then sync new workouts from a private Google Drive folder. [Step-by-step web guide](https://byjeremycheung.com/fitness-connectors/healthfit/)
+
+| What you can query | Examples |
+|---|---|
+| Route and elevation | GPS coordinates on explicit request, altitude and elevation changes |
+| Effort | Recorded power, cadence and heart rate |
+| Pace and distance | Timestamped speed and distance, complete kilometre splits and laps |
+| Other sports | Swim lengths and strength sets when included in the export |
+
+HealthFit on iPhone is the export source for this setup. Use FIT files for routes and sensor streams. The importer skips standalone GPX files. Fields depend on what your device recorded and what the export includes.
+
+Use the public code to set up a **separate private GitHub repository** on its `main` branch. The import Worker accepts GitHub Actions jobs only from the configured private repository. Scheduled scans sync the folder daily. Enable upload-triggered imports to pick up new workouts as they reach Drive.
 
 ## 1. Confirm the export
 
